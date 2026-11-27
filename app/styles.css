@@ -90,3 +90,17 @@ html,body,button,input{font-family:'Lato',Arial,sans-serif}
 .mega-card span{font-family:'Lato',Arial,sans-serif;font-size:11px;font-weight:400;color:#363636}
 @media(min-width:761px) and (max-width:1000px){.mega-menu{max-width:850px;grid-template-columns:31% 69%}.mega-links button{font-size:9px;letter-spacing:1px}.mega-card-art{aspect-ratio:.85}}
 @media(max-width:760px){.mega-menu-shell{display:none}}
+
+
+/* Mega-menu layout hardening and visual alignment with reference */
+header.site-header .mega-menu-shell{position:absolute!important;top:100%!important;left:0!important;right:0!important;display:block!important;width:100%!important;z-index:100!important;background:transparent;pointer-events:none}
+header.site-header .mega-menu-shell .mega-menu{box-sizing:border-box!important;display:grid!important;grid-template-columns:30% minmax(0,70%)!important;max-width:1120px!important;width:calc(100% - 48px)!important;min-height:0!important;margin:-1px auto 0!important;padding:18px 19px 24px 26px!important;background:#fff!important;box-shadow:0 2px 12px rgba(0,0,0,.19)!important;border:1px solid #e6e6e6!important;gap:0!important;pointer-events:auto}
+header.site-header .mega-links{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:0!important;padding:0 25px 0 0!important}
+header.site-header .mega-links button{display:block!important;flex:0 0 auto!important;width:100%!important;text-align:left!important;border:0!important;background:transparent!important;padding:9px 0!important;margin:0!important;min-height:0!important;border-radius:0!important;color:#363636!important;font-family:'Lato',Arial,sans-serif!important;font-size:10px!important;font-weight:700!important;letter-spacing:1.8px!important;line-height:1.5!important;white-space:normal!important}
+header.site-header .mega-links button:hover{color:#b59a75!important;text-decoration:underline!important}
+header.site-header .mega-cards{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important;align-items:start!important}
+header.site-header .mega-cards .mega-card{border:0!important;border-radius:0!important;background:transparent!important;min-width:0!important;width:100%!important;margin:0!important;padding:0!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+header.site-header .mega-card-art{position:relative!important;width:100%!important;height:auto!important;aspect-ratio:0.73!important;overflow:hidden!important;background:#eee!important;border:0!important}
+header.site-header .mega-card-art .product-art{width:100%!important;height:100%!important;aspect-ratio:auto!important;display:flex!important;align-items:center!important;justify-content:center!important}
+header.site-header .mega-cards .mega-card span{font-family:'Lato',Arial,sans-serif!important;font-size:11px!important;font-weight:400!important;text-align:center!important;color:#262626!important;line-height:1.4!important}
+@media(max-width:760px){header.site-header .mega-menu-shell{display:none!important}}
