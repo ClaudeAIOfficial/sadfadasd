@@ -113,3 +113,13 @@ header.site-header .mega-cards .mega-card span{font-family:'Lato',Arial,sans-ser
 .gift-banner-hotspot{position:absolute;left:43%;top:50%;width:24%;height:27%;background:transparent;border:0;cursor:pointer;z-index:2}
 .gift-banner-hero .hero-dots{z-index:3}
 @media(max-width:760px){.gift-banner-hero{aspect-ratio:1.85;min-height:220px}.gift-banner-image{background-size:cover;background-position:center}.gift-banner-hotspot{left:38%;width:35%;top:50%}}
+
+/* Full-width storefront and source-image presentation fix */
+html{width:100%;max-width:none;overflow-x:hidden}
+body{width:100%;max-width:none;min-width:0;overflow-x:hidden;margin:0}
+#__next,main,.site-header,.topline,footer{width:100%;max-width:none}
+main{display:block}
+.gift-banner-hero{position:relative!important;display:block!important;width:100%!important;max-width:none!important;margin:0!important;min-height:0!important;aspect-ratio:2048/684!important;overflow:hidden!important;background:#a99280!important}
+.gift-banner-hero .gift-banner-image{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;background-image:url('/gift-shop-banner.jpg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;image-rendering:auto}
+.gift-banner-hero .gift-banner-hotspot{z-index:4}
+@media(max-width:760px){.gift-banner-hero{width:100%!important;aspect-ratio:1.85!important}.gift-banner-hero .gift-banner-image{background-size:cover!important}}
