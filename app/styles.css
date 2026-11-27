@@ -104,3 +104,12 @@ header.site-header .mega-card-art{position:relative!important;width:100%!importa
 header.site-header .mega-card-art .product-art{width:100%!important;height:100%!important;aspect-ratio:auto!important;display:flex!important;align-items:center!important;justify-content:center!important}
 header.site-header .mega-cards .mega-card span{font-family:'Lato',Arial,sans-serif!important;font-size:11px!important;font-weight:400!important;text-align:center!important;color:#262626!important;line-height:1.4!important}
 @media(max-width:760px){header.site-header .mega-menu-shell{display:none!important}}
+
+
+/* User-provided Gift Shop hero banner */
+.gift-banner-hero{height:auto!important;aspect-ratio:2048/684;min-height:260px;max-height:620px;background:#b29b87!important;display:block!important;position:relative!important}
+.gift-banner-hero:before{display:none!important}
+.gift-banner-image{position:absolute;inset:0;background-image:url('/gift-shop-banner.jpg');background-repeat:no-repeat;background-position:center;background-size:cover}
+.gift-banner-hotspot{position:absolute;left:43%;top:50%;width:24%;height:27%;background:transparent;border:0;cursor:pointer;z-index:2}
+.gift-banner-hero .hero-dots{z-index:3}
+@media(max-width:760px){.gift-banner-hero{aspect-ratio:1.85;min-height:220px}.gift-banner-image{background-size:cover;background-position:center}.gift-banner-hotspot{left:38%;width:35%;top:50%}}
